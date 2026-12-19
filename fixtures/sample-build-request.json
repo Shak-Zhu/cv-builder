@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "input_mode": "auto",
+  "material_state": "complete_with_jd",
+  "conversation_locale": "zh-Hans",
+  "output_locales": ["zh-Hans", "en-GB"],
+  "market": "uk",
+  "channel": "ats-portal",
+  "career_stage": "experienced",
+  "design": "application",
+  "page_intent": "auto",
+  "paper": "a4",
+  "target_role": "Senior Project Manager",
+  "target_company": "Example Labs",
+  "job_description_provided": true,
+  "source_cv_provided": true,
+  "content_lock": "polish",
+  "field_policy": {
+    "photo": "omit",
+    "birth_date": "omit",
+    "address": "city-only",
+    "nationality": "omit",
+    "salary": "omit",
+    "references": "omit"
+  },
+  "question_policy": {
+    "max_initial_questions": 4,
+    "progressive_discovery": true,
+    "allow_assumptions": false
+  }
+}

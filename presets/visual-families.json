@@ -1,0 +1,244 @@
+{
+  "version": "2.0",
+  "note": "Visual families for scripts/render_family.py. Each family uses one matched type system, so the English and Chinese editions look like the same document. Latin and Chinese faces come from the same Adobe/Google designs: Source Serif 4 with Noto Serif CJK, Source Sans 3 with Noto Sans CJK. Simplified and Traditional Chinese use separate SC and TC fonts. A stable hash of profile_id picks the palette, so different people get different but controlled colours; --palette overrides it.",
+  "references": {
+    "classic": "Butterick, Practical Typography (resumes chapter); jakegut/resume; sb2nov/resume",
+    "modern": "posquit0/Awesome-CV",
+    "sidebar": "deedy/Deedy-Resume; liantze/AltaCV"
+  },
+  "aliases": {
+    "application": "classic",
+    "gridline": "classic",
+    "cjk-structured": "classic",
+    "classic": "classic",
+    "professional-brief": "modern",
+    "impact-modular": "modern",
+    "modern": "modern",
+    "editorial": "sidebar",
+    "quiet-editorial": "sidebar",
+    "sidebar": "sidebar"
+  },
+  "type_systems": {
+    "serif": {
+      "latin": "Source Serif 4",
+      "zh-Hans": "Noto Serif SC",
+      "zh-Hant": "Noto Serif TC"
+    },
+    "sans": {
+      "latin": "Source Sans 3",
+      "zh-Hans": "Noto Sans SC",
+      "zh-Hant": "Noto Sans TC"
+    }
+  },
+  "families": {
+    "classic": {
+      "description": "Single-column serif CV. Generous margins, small letterspaced headings with a hairline, role and date on one line, organisation in italics. ATS-safe; use it for portals and formal applications.",
+      "ats_safe": true,
+      "section_style": "rule-below",
+      "type": {
+        "body": "serif",
+        "head": "serif",
+        "name": "serif"
+      },
+      "palettes": [
+        {
+          "id": "ink",
+          "ink": "#1C1C1E",
+          "muted": "#5B5B60",
+          "accent": "#1C1C1E",
+          "rule": "#BCBCC2",
+          "panel": "#FFFFFF"
+        },
+        {
+          "id": "oxblood",
+          "ink": "#1C1C1E",
+          "muted": "#5B5B60",
+          "accent": "#7A2B24",
+          "rule": "#C9B9B6",
+          "panel": "#FFFFFF"
+        },
+        {
+          "id": "navy",
+          "ink": "#1C1C1E",
+          "muted": "#55606B",
+          "accent": "#1E3A5C",
+          "rule": "#B8C2CC",
+          "panel": "#FFFFFF"
+        }
+      ],
+      "margin": {
+        "x": 21,
+        "top": 17,
+        "bottom": 16
+      },
+      "size": {
+        "latin": {
+          "body": 10.4,
+          "meta": 9.2,
+          "section": 9.4,
+          "name": 27,
+          "headline": 11,
+          "impact": 13,
+          "leading": 0.62,
+          "entry_gap": 10,
+          "bullet_gap": 3.2,
+          "section_gap": 16
+        },
+        "cjk": {
+          "body": 10,
+          "meta": 9,
+          "section": 10.6,
+          "name": 24,
+          "headline": 10.8,
+          "impact": 13,
+          "leading": 0.8,
+          "entry_gap": 10,
+          "bullet_gap": 3.4,
+          "section_gap": 16
+        }
+      }
+    },
+    "modern": {
+      "description": "Centred masthead with a light first name and bold surname, one accent colour on the headline, section labels and locations, section rules that run to the margin, and an optional row of evidence-backed metrics.",
+      "ats_safe": false,
+      "section_style": "rule-right",
+      "type": {
+        "body": "sans",
+        "head": "sans",
+        "name": "sans"
+      },
+      "palettes": [
+        {
+          "id": "vermilion",
+          "ink": "#222222",
+          "muted": "#666666",
+          "accent": "#C0392B",
+          "rule": "#D5D5D5",
+          "panel": "#FFFFFF"
+        },
+        {
+          "id": "teal",
+          "ink": "#222222",
+          "muted": "#626A6A",
+          "accent": "#17706B",
+          "rule": "#CFDADA",
+          "panel": "#FFFFFF"
+        },
+        {
+          "id": "cobalt",
+          "ink": "#222222",
+          "muted": "#5F6670",
+          "accent": "#1F5A9E",
+          "rule": "#CCD6E2",
+          "panel": "#FFFFFF"
+        },
+        {
+          "id": "plum",
+          "ink": "#222222",
+          "muted": "#66616B",
+          "accent": "#6A3F8C",
+          "rule": "#D8D0DF",
+          "panel": "#FFFFFF"
+        }
+      ],
+      "margin": {
+        "x": 16,
+        "top": 15,
+        "bottom": 14
+      },
+      "size": {
+        "latin": {
+          "body": 10.2,
+          "meta": 9,
+          "section": 11.2,
+          "name": 30,
+          "headline": 9.4,
+          "impact": 14,
+          "leading": 0.58,
+          "entry_gap": 10,
+          "bullet_gap": 3,
+          "section_gap": 15
+        },
+        "cjk": {
+          "body": 9.8,
+          "meta": 8.8,
+          "section": 11.4,
+          "name": 26,
+          "headline": 10,
+          "impact": 14,
+          "leading": 0.78,
+          "entry_gap": 10,
+          "bullet_gap": 3.2,
+          "section_gap": 15
+        }
+      }
+    },
+    "sidebar": {
+      "description": "Two columns. A tinted left panel holds education, skills, certifications and languages in one consistent item style; the right column holds profile, experience and projects. For direct sharing; keep a classic edition for portals.",
+      "ats_safe": false,
+      "section_style": "plain",
+      "type": {
+        "body": "sans",
+        "head": "sans",
+        "name": "sans"
+      },
+      "palettes": [
+        {
+          "id": "graphite",
+          "ink": "#262626",
+          "muted": "#6B6B6B",
+          "accent": "#2F2F2F",
+          "rule": "#D6D6D6",
+          "panel": "#F4F4F3"
+        },
+        {
+          "id": "lagoon",
+          "ink": "#262626",
+          "muted": "#667070",
+          "accent": "#0E6670",
+          "rule": "#CADCDE",
+          "panel": "#EFF5F5"
+        },
+        {
+          "id": "rust",
+          "ink": "#262626",
+          "muted": "#6E6660",
+          "accent": "#94461C",
+          "rule": "#DFD2C8",
+          "panel": "#F7F2EE"
+        }
+      ],
+      "margin": {
+        "x": 14,
+        "top": 14,
+        "bottom": 13
+      },
+      "size": {
+        "latin": {
+          "body": 9.9,
+          "meta": 8.8,
+          "section": 9.2,
+          "name": 30,
+          "headline": 9.4,
+          "impact": 13,
+          "leading": 0.6,
+          "entry_gap": 10,
+          "bullet_gap": 3,
+          "section_gap": 15
+        },
+      "cjk": {
+        "body": 10,
+        "meta": 8.9,
+        "section": 10.6,
+        "name": 26,
+        "headline": 10,
+        "impact": 13,
+        "leading": 0.86,
+          "entry_gap": 10,
+          "bullet_gap": 3.2,
+          "section_gap": 15
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,669 @@
+{
+  "version": "2.0",
+  "profile_id": "showcase-product-ops",
+  "default_locale": "en-GB",
+  "default_variant": "premium-visual",
+  "identity": {
+    "names": {
+      "preferred": "Jordan Lin",
+      "locales": {
+        "en-GB": "Jordan Lin",
+        "zh-Hans": "林卓",
+        "zh-Hant": "林卓"
+      }
+    },
+    "headline": {
+      "en-GB": "Product Operations Lead · Logistics & Fintech",
+      "zh-Hans": "产品运营负责人 · 物流与金融科技",
+      "zh-Hant": "產品營運負責人 · 物流與金融科技"
+    },
+    "contact": {
+      "location": {
+        "en-GB": "London, UK",
+        "zh-Hans": "英国伦敦",
+        "zh-Hant": "英國倫敦"
+      },
+      "email": "jordan.lin@example.com",
+      "phone": "+44 20 7946 0321",
+      "website": "https://jordanlin.example.com",
+      "linkedin": "https://www.linkedin.com/in/jordan-lin-example"
+    }
+  },
+  "facts": {
+    "summary": {
+      "en-GB": "Product operations lead with 10 years across logistics, payments and retail. Builds the planning and release rhythm that lets product, engineering and commercial teams ship on schedule, and turns delivery data into decisions.",
+      "zh-Hans": "拥有十年物流、支付与零售行业经验的产品运营负责人。为产品、研发与商业团队建立稳定的规划与发布节奏，保障按计划交付，并把交付数据转化为管理决策。",
+      "zh-Hant": "擁有十年物流、支付與零售產業經驗的產品營運負責人。為產品、研發與商業團隊建立穩定的規劃與發佈節奏，確保按計畫交付，並把交付數據轉化為管理決策。"
+    },
+    "experiences": [
+      {
+        "id": "northwind",
+        "company": {
+          "en-GB": "Northwind Logistics",
+          "zh-Hans": "Northwind Logistics",
+          "zh-Hant": "Northwind Logistics"
+        },
+        "role": {
+          "en-GB": "Senior Product Operations Manager",
+          "zh-Hans": "高级产品运营经理",
+          "zh-Hant": "資深產品營運經理"
+        },
+        "location": {
+          "en-GB": "London, UK",
+          "zh-Hans": "英国伦敦",
+          "zh-Hant": "英國倫敦"
+        },
+        "dates": {
+          "start": "2022-03",
+          "end": "present"
+        },
+        "summary": {
+          "en-GB": "Product operations for a 40-person routing and fleet platform group.",
+          "zh-Hans": "负责 40 人规模的路径规划与车队平台团队的产品运营。",
+          "zh-Hant": "負責 40 人規模的路徑規劃與車隊平台團隊的產品營運。"
+        },
+        "achievements": [
+          {
+            "id": "nw-cadence",
+            "text": {
+              "en-GB": "Introduced a quarterly planning and release cadence across 5 product squads, cutting missed release dates from 9 to 2 per quarter.",
+              "zh-Hans": "在 5 个产品小组推行季度规划与发布节奏，每季度延期发布从 9 次降至 2 次。",
+              "zh-Hant": "在 5 個產品小組推行季度規劃與發佈節奏，每季延期發佈從 9 次降至 2 次。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-nw-metrics"
+            ],
+            "metrics": [
+              {
+                "id": "nw-cadence-m",
+                "value": "9 → 2",
+                "label": {
+                  "en-GB": "missed releases per quarter",
+                  "zh-Hans": "每季度延期发布次数",
+                  "zh-Hant": "每季延期發佈次數"
+                },
+                "evidence_ids": [
+                  "e-nw-metrics"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "nw-dashboard",
+            "text": {
+              "en-GB": "Built the delivery health dashboard now used in the monthly leadership review, replacing 6 manually compiled reports.",
+              "zh-Hans": "搭建交付健康度看板，替代 6 份人工汇总报表，现已用于月度管理层评审。",
+              "zh-Hant": "搭建交付健康度看板，取代 6 份人工彙整報表，現已用於月度管理層評審。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-nw-role"
+            ]
+          },
+          {
+            "id": "nw-intake",
+            "text": {
+              "en-GB": "Redesigned request intake with the commercial teams; median time from request to decision fell from 21 to 8 days.",
+              "zh-Hans": "与商业团队重新设计需求受理流程，从提交到决策的中位时长由 21 天缩短至 8 天。",
+              "zh-Hant": "與商業團隊重新設計需求受理流程，從提交到決策的中位時長由 21 天縮短至 8 天。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-nw-metrics"
+            ],
+            "metrics": [
+              {
+                "id": "nw-intake-m",
+                "value": "21 → 8 days",
+                "label": {
+                  "en-GB": "median request-to-decision time",
+                  "zh-Hans": "需求决策中位时长",
+                  "zh-Hant": "需求決策中位時長"
+                },
+                "evidence_ids": [
+                  "e-nw-metrics"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "nw-team",
+            "text": {
+              "en-GB": "Hired and coached a team of 3 product operations analysts.",
+              "zh-Hans": "招聘并培养 3 名产品运营分析师。",
+              "zh-Hant": "招募並培養 3 名產品營運分析師。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-nw-role"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "brightlane",
+        "company": {
+          "en-GB": "Brightlane Payments",
+          "zh-Hans": "Brightlane Payments",
+          "zh-Hant": "Brightlane Payments"
+        },
+        "role": {
+          "en-GB": "Product Operations Lead",
+          "zh-Hans": "产品运营主管",
+          "zh-Hant": "產品營運主管"
+        },
+        "location": {
+          "en-GB": "Singapore",
+          "zh-Hans": "新加坡",
+          "zh-Hant": "新加坡"
+        },
+        "dates": {
+          "start": "2019-06",
+          "end": "2022-02"
+        },
+        "summary": {
+          "en-GB": "Merchant onboarding and payment operations across 6 Southeast Asian markets.",
+          "zh-Hans": "负责东南亚六个市场的商户入驻与支付运营。",
+          "zh-Hant": "負責東南亞六個市場的商戶入駐與支付營運。"
+        },
+        "achievements": [
+          {
+            "id": "bl-onboarding",
+            "text": {
+              "en-GB": "Rebuilt merchant onboarding with risk and compliance; average activation time dropped from 14 to 5 working days.",
+              "zh-Hans": "联合风控与合规重建商户入驻流程，平均激活时间由 14 个工作日缩短至 5 个工作日。",
+              "zh-Hant": "聯合風控與合規重建商戶入駐流程，平均啟用時間由 14 個工作天縮短至 5 個工作天。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-bl-metrics"
+            ],
+            "metrics": [
+              {
+                "id": "bl-onboarding-m",
+                "value": "14 → 5 days",
+                "label": {
+                  "en-GB": "merchant activation time",
+                  "zh-Hans": "商户激活时间",
+                  "zh-Hant": "商戶啟用時間"
+                },
+                "evidence_ids": [
+                  "e-bl-metrics"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bl-launch",
+            "text": {
+              "en-GB": "Coordinated the launch of local payment methods in Vietnam and the Philippines across 8 internal teams.",
+              "zh-Hans": "协调 8 个内部团队，在越南和菲律宾上线本地支付方式。",
+              "zh-Hant": "協調 8 個內部團隊，在越南和菲律賓上線本地支付方式。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-bl-role"
+            ]
+          },
+          {
+            "id": "bl-playbook",
+            "text": {
+              "en-GB": "Wrote the market launch playbook used for the later launches in Thailand and Malaysia.",
+              "zh-Hans": "编写市场上线手册，后续泰国与马来西亚上线均沿用。",
+              "zh-Hant": "編寫市場上線手冊，後續泰國與馬來西亞上線皆沿用。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-bl-role"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "meridian",
+        "company": {
+          "en-GB": "Meridian Retail Group",
+          "zh-Hans": "Meridian Retail Group",
+          "zh-Hant": "Meridian Retail Group"
+        },
+        "role": {
+          "en-GB": "Project Manager, Digital Commerce",
+          "zh-Hans": "项目经理（数字零售）",
+          "zh-Hant": "專案經理（數位零售）"
+        },
+        "location": {
+          "en-GB": "Shanghai, China",
+          "zh-Hans": "中国上海",
+          "zh-Hant": "中國上海"
+        },
+        "dates": {
+          "start": "2016-07",
+          "end": "2019-05"
+        },
+        "summary": {
+          "en-GB": "Omnichannel programmes for a 300-store retail chain.",
+          "zh-Hans": "负责 300 家门店连锁零售企业的全渠道项目。",
+          "zh-Hant": "負責 300 家門市連鎖零售企業的全通路專案。"
+        },
+        "achievements": [
+          {
+            "id": "mr-collect",
+            "text": {
+              "en-GB": "Delivered click-and-collect to 120 stores in 11 months, within budget.",
+              "zh-Hans": "11 个月内在 120 家门店上线线上下单、门店自提，预算内完成。",
+              "zh-Hant": "11 個月內在 120 家門市上線線上下單、門市自取，於預算內完成。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-mr-role"
+            ]
+          },
+          {
+            "id": "mr-pmo",
+            "text": {
+              "en-GB": "Set up the programme office that tracked 14 concurrent digital projects.",
+              "zh-Hans": "搭建项目管理办公室，统筹跟踪 14 个并行的数字化项目。",
+              "zh-Hant": "建立專案管理辦公室，統籌追蹤 14 個並行的數位化專案。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-mr-role"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kestrel",
+        "company": {
+          "en-GB": "Kestrel Consulting",
+          "zh-Hans": "Kestrel Consulting",
+          "zh-Hant": "Kestrel Consulting"
+        },
+        "role": {
+          "en-GB": "Business Analyst",
+          "zh-Hans": "商业分析师",
+          "zh-Hant": "商業分析師"
+        },
+        "location": {
+          "en-GB": "Shanghai, China",
+          "zh-Hans": "中国上海",
+          "zh-Hant": "中國上海"
+        },
+        "dates": {
+          "start": "2014-07",
+          "end": "2016-06"
+        },
+        "achievements": [
+          {
+            "id": "kc-models",
+            "text": {
+              "en-GB": "Built demand and cost models for supply-chain clients in retail and consumer goods.",
+              "zh-Hans": "为零售与消费品行业的供应链客户搭建需求与成本模型。",
+              "zh-Hant": "為零售與消費品產業的供應鏈客戶建立需求與成本模型。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-kc-role"
+            ]
+          },
+          {
+            "id": "kc-workshops",
+            "text": {
+              "en-GB": "Prepared and ran client workshops for operating model redesigns.",
+              "zh-Hans": "筹备并主持客户运营模式重塑工作坊。",
+              "zh-Hant": "籌備並主持客戶營運模式重塑工作坊。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-kc-role"
+            ]
+          }
+        ]
+      }
+    ],
+    "education": [
+      {
+        "id": "lse-msc",
+        "institution": {
+          "en-GB": "London School of Economics",
+          "zh-Hans": "伦敦政治经济学院",
+          "zh-Hant": "倫敦政治經濟學院"
+        },
+        "degree": {
+          "en-GB": "MSc Management",
+          "zh-Hans": "管理学理学硕士",
+          "zh-Hant": "管理學理學碩士"
+        },
+        "dates": {
+          "start": "2013",
+          "end": "2014"
+        },
+        "highlights": []
+      },
+      {
+        "id": "tongji-beng",
+        "institution": {
+          "en-GB": "Tongji University",
+          "zh-Hans": "同济大学",
+          "zh-Hant": "同濟大學"
+        },
+        "degree": {
+          "en-GB": "BEng Industrial Engineering",
+          "zh-Hans": "工业工程工学学士",
+          "zh-Hant": "工業工程工學學士"
+        },
+        "dates": {
+          "start": "2009",
+          "end": "2013"
+        },
+        "highlights": []
+      }
+    ],
+    "skills": [
+      {
+        "id": "sk-governance",
+        "name": {
+          "en-GB": "Delivery governance",
+          "zh-Hans": "交付治理",
+          "zh-Hant": "交付治理"
+        },
+        "category": "method",
+        "evidence_ids": [
+          "e-nw-role"
+        ]
+      },
+      {
+        "id": "sk-planning",
+        "name": {
+          "en-GB": "Quarterly planning & OKRs",
+          "zh-Hans": "季度规划与 OKR",
+          "zh-Hant": "季度規劃與 OKR"
+        },
+        "category": "method"
+      },
+      {
+        "id": "sk-process",
+        "name": {
+          "en-GB": "Process design",
+          "zh-Hans": "流程设计",
+          "zh-Hant": "流程設計"
+        },
+        "category": "method"
+      },
+      {
+        "id": "sk-logistics",
+        "name": {
+          "en-GB": "Logistics & fleet",
+          "zh-Hans": "物流与车队",
+          "zh-Hant": "物流與車隊"
+        },
+        "category": "domain"
+      },
+      {
+        "id": "sk-payments",
+        "name": {
+          "en-GB": "Payments & merchant onboarding",
+          "zh-Hans": "支付与商户入驻",
+          "zh-Hant": "支付與商戶入駐"
+        },
+        "category": "domain"
+      },
+      {
+        "id": "sk-sql",
+        "name": {
+          "en-GB": "SQL",
+          "zh-Hans": "SQL",
+          "zh-Hant": "SQL"
+        },
+        "category": "tools"
+      },
+      {
+        "id": "sk-jira",
+        "name": {
+          "en-GB": "Jira & Confluence",
+          "zh-Hans": "Jira & Confluence",
+          "zh-Hant": "Jira & Confluence"
+        },
+        "category": "tools"
+      },
+      {
+        "id": "sk-looker",
+        "name": {
+          "en-GB": "Looker",
+          "zh-Hans": "Looker",
+          "zh-Hant": "Looker"
+        },
+        "category": "tools"
+      }
+    ],
+    "certifications": [
+      {
+        "id": "cert-psm",
+        "name": {
+          "en-GB": "Professional Scrum Master I",
+          "zh-Hans": "Professional Scrum Master I",
+          "zh-Hant": "Professional Scrum Master I"
+        },
+        "issuer": {
+          "en-GB": "Scrum.org",
+          "zh-Hans": "Scrum.org",
+          "zh-Hant": "Scrum.org"
+        },
+        "date": "2020",
+        "evidence_ids": [
+          "e-certs"
+        ]
+      },
+      {
+        "id": "cert-prince2",
+        "name": {
+          "en-GB": "PRINCE2 Practitioner",
+          "zh-Hans": "PRINCE2 Practitioner",
+          "zh-Hant": "PRINCE2 Practitioner"
+        },
+        "issuer": {
+          "en-GB": "AXELOS",
+          "zh-Hans": "AXELOS",
+          "zh-Hant": "AXELOS"
+        },
+        "date": "2017",
+        "evidence_ids": [
+          "e-certs"
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "id": "route-replatform",
+        "name": {
+          "en-GB": "Routing engine re-platform",
+          "zh-Hans": "路径引擎平台迁移",
+          "zh-Hant": "路徑引擎平台遷移"
+        },
+        "role": {
+          "en-GB": "Programme lead",
+          "zh-Hans": "项目负责人",
+          "zh-Hant": "專案負責人"
+        },
+        "summary": {
+          "en-GB": "Migration of route planning from a legacy monolith to services.",
+          "zh-Hans": "将路径规划从旧单体系统迁移至服务化架构。",
+          "zh-Hant": "將路徑規劃從舊單體系統遷移至服務化架構。"
+        },
+        "achievements": [
+          {
+            "id": "route-stages",
+            "text": {
+              "en-GB": "Sequenced the migration in 4 stages with no unplanned downtime for depot operations.",
+              "zh-Hans": "将迁移拆分为 4 个阶段，仓配作业零计划外停机。",
+              "zh-Hant": "將遷移拆分為 4 個階段，倉配作業零計畫外停機。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-proj-route"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ops-guild",
+        "name": {
+          "en-GB": "Product operations guild",
+          "zh-Hans": "产品运营协作社群",
+          "zh-Hant": "產品營運協作社群"
+        },
+        "role": {
+          "en-GB": "Founder",
+          "zh-Hans": "发起人",
+          "zh-Hant": "發起人"
+        },
+        "summary": {
+          "en-GB": "Internal community of practice for operations and delivery roles.",
+          "zh-Hans": "面向运营与交付岗位的内部实践社群。",
+          "zh-Hant": "面向營運與交付職位的內部實踐社群。"
+        },
+        "achievements": [
+          {
+            "id": "guild-growth",
+            "text": {
+              "en-GB": "Grew to 60 members across 4 offices and runs a monthly case review.",
+              "zh-Hans": "覆盖 4 个办公室、60 名成员，每月举办案例复盘。",
+              "zh-Hant": "涵蓋 4 個辦公室、60 名成員，每月舉辦案例覆盤。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": [
+              "e-proj-guild"
+            ]
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": "lang-en",
+        "name": {
+          "en-GB": "English",
+          "zh-Hans": "英语",
+          "zh-Hant": "英語"
+        },
+        "fluency": {
+          "en-GB": "Professional",
+          "zh-Hans": "工作语言",
+          "zh-Hant": "工作語言"
+        },
+        "framework": "CEFR"
+      },
+      {
+        "id": "lang-zh",
+        "name": {
+          "en-GB": "Mandarin Chinese",
+          "zh-Hans": "中文",
+          "zh-Hant": "中文"
+        },
+        "fluency": {
+          "en-GB": "Native",
+          "zh-Hans": "母语",
+          "zh-Hant": "母語"
+        }
+      },
+      {
+        "id": "lang-yue",
+        "name": {
+          "en-GB": "Cantonese",
+          "zh-Hans": "粤语",
+          "zh-Hant": "粵語"
+        },
+        "fluency": {
+          "en-GB": "Conversational",
+          "zh-Hans": "日常交流",
+          "zh-Hant": "日常交流"
+        }
+      }
+    ]
+  },
+  "terminology": [],
+  "evidence": [
+    {
+      "id": "e-nw-role",
+      "type": "user-provided",
+      "source": "fictional-showcase-fixture",
+      "locator": "e-nw-role",
+      "excerpt": "Fictional record used only to test layout; not a real person.",
+      "verified": true,
+      "captured_at": "2026-12-19"
+    },
+    {
+      "id": "e-nw-metrics",
+      "type": "user-provided",
+      "source": "fictional-showcase-fixture",
+      "locator": "e-nw-metrics",
+      "excerpt": "Fictional record used only to test layout; not a real person.",
+      "verified": true,
+      "captured_at": "2026-12-19"
+    },
+    {
+      "id": "e-bl-role",
+      "type": "user-provided",
+      "source": "fictional-showcase-fixture",
+      "locator": "e-bl-role",
+      "excerpt": "Fictional record used only to test layout; not a real person.",
+      "verified": true,
+      "captured_at": "2026-12-19"
+    },
+    {
+      "id": "e-bl-metrics",
+      "type": "user-provided",
+      "source": "fictional-showcase-fixture",
+      "locator": "e-bl-metrics",
+      "excerpt": "Fictional record used only to test layout; not a real person.",
+      "verified": true,
+      "captured_at": "2026-12-19"
+    },
+    {
+      "id": "e-mr-role",
+      "type": "user-provided",
+      "source": "fictional-showcase-fixture",
+      "locator": "e-mr-role",
+      "excerpt": "Fictional record used only to test layout; not a real person.",
+      "verified": true,
+      "captured_at": "2026-12-19"
+    },
+    {
+      "id": "e-kc-role",
+      "type": "user-provided",
+      "source": "fictional-showcase-fixture",
+      "locator": "e-kc-role",
+      "excerpt": "Fictional record used only to test layout; not a real person.",
+      "verified": true,
+      "captured_at": "2026-12-19"
+    },
+    {
+      "id": "e-proj-route",
+      "type": "user-provided",
+      "source": "fictional-showcase-fixture",
+      "locator": "e-proj-route",
+      "excerpt": "Fictional record used only to test layout; not a real person.",
+      "verified": true,
+      "captured_at": "2026-12-19"
+    },
+    {
+      "id": "e-proj-guild",
+      "type": "user-provided",
+      "source": "fictional-showcase-fixture",
+      "locator": "e-proj-guild",
+      "excerpt": "Fictional record used only to test layout; not a real person.",
+      "verified": true,
+      "captured_at": "2026-12-19"
+    },
+    {
+      "id": "e-certs",
+      "type": "user-provided",
+      "source": "fictional-showcase-fixture",
+      "locator": "e-certs",
+      "excerpt": "Fictional record used only to test layout; not a real person.",
+      "verified": true,
+      "captured_at": "2026-12-19"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "editions": {
+    "en-GB": {"language": "en", "date_style": "MMM YYYY", "ongoing_label": "present"},
+    "en-US": {"language": "en", "date_style": "MMM YYYY", "ongoing_label": "present"},
+    "zh-Hans": {"language": "zh", "date_style": "YYYY年M月", "ongoing_label": "至今"},
+    "zh-Hant": {"language": "zh", "date_style": "YYYY年M月", "ongoing_label": "至今"}
+  },
+  "output_language_questions": {
+    "en": "Would you like a Chinese CV, an English CV, or two separate editions?",
+    "zh-Hans": "你希望简历只出中文版、只出英文版，还是中英各一份？",
+    "zh-Hant": "你希望履歷只出中文版、只出英文版，還是中英各一份？"
+  }
+}

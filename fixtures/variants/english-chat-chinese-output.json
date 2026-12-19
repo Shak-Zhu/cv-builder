@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "input_mode": "polish_rebuild",
+  "conversation_locale": "en",
+  "output_locales": ["zh-Hans"],
+  "market": "uk",
+  "channel": "direct-recruiter",
+  "channel_locale": "en-GB",
+  "career_stage": "experienced",
+  "page_limit": 1
+}

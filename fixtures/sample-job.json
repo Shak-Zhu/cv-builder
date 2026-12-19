@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "job_id": "sample-ai-pm",
+  "source": {
+    "title": "AI Project Manager",
+    "company": "Example Labs",
+    "language": "en-GB",
+    "captured_at": "2026-12-18",
+    "raw_text": "We are looking for an AI Project Manager to lead cross-functional delivery. PMP is preferred. Experience with stakeholder management, roadmap and UAT is required."
+  },
+  "summary": "Lead AI delivery across product, engineering and business teams.",
+  "requirements": [
+    {
+      "id": "r-ai-delivery",
+      "text": "Experience leading AI product delivery",
+      "priority": "required",
+      "category": "experience",
+      "terms": ["AI product delivery", "AI delivery", "AI 工作流"],
+      "aliases": ["AI project delivery"]
+    },
+    {
+      "id": "r-stakeholders",
+      "text": "Strong stakeholder management and cross-functional communication",
+      "priority": "required",
+      "category": "skill",
+      "terms": ["stakeholder management", "cross-functional communication"],
+      "aliases": ["干系人管理"]
+    },
+    {
+      "id": "r-uat",
+      "text": "Experience with UAT and release readiness",
+      "priority": "required",
+      "category": "responsibility",
+      "terms": ["UAT", "release readiness", "用户验收测试"]
+    },
+    {
+      "id": "r-pmp",
+      "text": "PMP certification",
+      "priority": "preferred",
+      "category": "certification",
+      "terms": ["PMP"]
+    }
+  ]
+}

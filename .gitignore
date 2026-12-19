@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Fonts are downloaded by scripts/fetch_fonts.py (OFL, ~70 MB)
+fonts/*.otf
+fonts/*.ttf
+fonts/OFL-*
+# Regression and local build output
+.codex_tmp/
+build/
+

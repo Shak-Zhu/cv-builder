@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/cv-builder/job-profile.schema.json",
+  "title": "Structured job description",
+  "description": "A requirement ledger for evidence-based CV tailoring.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "job_id", "source", "requirements"],
+  "properties": {
+    "version": {"const": "1.0"},
+    "job_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$"},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "language"],
+      "properties": {
+        "title": {"type": "string"},
+        "company": {"type": "string"},
+        "url": {"type": "string", "format": "uri"},
+        "language": {"type": "string", "enum": ["en-GB", "en-US", "zh-Hans", "zh-Hant"]},
+        "captured_at": {"type": "string"},
+        "raw_text": {"type": "string"}
+      }
+    },
+    "summary": {"type": "string"},
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "text", "priority", "category", "terms"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$"},
+          "text": {"type": "string", "minLength": 1},
+          "priority": {"type": "string", "enum": ["required", "preferred", "context"]},
+          "category": {"type": "string", "enum": ["skill", "experience", "education", "language", "certification", "responsibility", "location", "other"]},
+          "terms": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+          "aliases": {"type": "array", "items": {"type": "string"}},
+          "source_span": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["start", "end"],
+            "properties": {"start": {"type": "integer", "minimum": 0}, "end": {"type": "integer", "minimum": 0}}
+          },
+          "notes": {"type": "string"}
+        }
+      }
+    }
+  }
+}

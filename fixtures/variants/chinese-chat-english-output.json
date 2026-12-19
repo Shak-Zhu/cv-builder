@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "input_mode": "polish_rebuild",
+  "material_state": "complete",
+  "conversation_locale": "zh-Hans",
+  "output_locales": ["en"],
+  "market": "mainland-cn",
+  "channel": "ats-portal",
+  "channel_locale": "zh-Hans",
+  "career_stage": "senior"
+}

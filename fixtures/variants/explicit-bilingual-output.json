@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "input_mode": "job_tailoring",
+  "conversation_locale": "mixed",
+  "output_locales": ["en", "zh-Hant"],
+  "market": "us",
+  "channel": "direct-recruiter",
+  "career_stage": "early",
+  "design": "professional-brief"
+}

@@ -1,0 +1,312 @@
+{
+  "version": "2.0",
+  "profile_id": "sample-bilingual-pm",
+  "default_locale": "en-GB",
+  "default_variant": "ats-single-column",
+  "identity": {
+    "names": {
+      "preferred": "Alex Chen",
+      "locales": {
+        "en-GB": "Alex Chen",
+        "zh-Hans": "陈明",
+        "zh-Hant": "陳明"
+      }
+    },
+    "headline": {
+      "en-GB": "Senior Project Manager | AI Product Delivery",
+      "zh-Hans": "高级项目经理｜AI 产品交付",
+      "zh-Hant": "高級專案經理｜AI 產品交付"
+    },
+    "contact": {
+      "location": {
+        "en-GB": "London, UK",
+        "zh-Hans": "英国伦敦",
+        "zh-Hant": "英國倫敦"
+      },
+      "email": "alex.chen@example.com",
+      "phone": "+44 20 7946 0958",
+      "linkedin": "https://www.linkedin.com/in/alex-chen",
+      "website": "https://alex-chen.example.com"
+    }
+  },
+  "facts": {
+    "summary": {
+      "en-GB": "Project manager who turns ambiguous business problems into governed delivery, measurable outcomes and repeatable operating mechanisms.",
+      "zh-Hans": "将复杂业务问题转化为可治理交付、可衡量结果和可复用协同机制的项目经理。",
+      "zh-Hant": "將複雜業務問題轉化為可治理交付、可衡量結果和可複用協同機制的專案經理。"
+    },
+    "experiences": [
+      {
+        "id": "northstar-ai",
+        "company": {
+          "en-GB": "Northstar AI",
+          "zh-Hans": "Northstar AI",
+          "zh-Hant": "Northstar AI"
+        },
+        "role": {
+          "en-GB": "Senior Project Manager",
+          "zh-Hans": "高级项目经理",
+          "zh-Hant": "高級專案經理"
+        },
+        "location": {
+          "en-GB": "London, UK",
+          "zh-Hans": "英国伦敦",
+          "zh-Hant": "英國倫敦"
+        },
+        "dates": {
+          "start": "2024-03",
+          "end": "present"
+        },
+        "summary": {
+          "en-GB": "AI product delivery and cross-functional portfolio governance.",
+          "zh-Hans": "AI 产品交付与跨团队项目组合治理。",
+          "zh-Hant": "AI 產品交付與跨團隊專案組合治理。"
+        },
+        "achievements": [
+          {
+            "id": "ai-delivery-ownership",
+            "text": {
+              "en-GB": "Owned product scope, roadmap and release governance for two AI workstreams across business, product and engineering stakeholders.",
+              "zh-Hans": "负责两条 AI 工作流的产品范围、路线图和发布治理，协调业务、产品与研发团队。",
+              "zh-Hant": "負責兩條 AI 工作流的產品範圍、路線圖和發佈治理，協調業務、產品與研發團隊。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": ["e-northstar-role"]
+          },
+          {
+            "id": "handover-result",
+            "text": {
+              "en-GB": "Reduced manual handover time by 80% and improved internal lead conversion from 13.6% to 27.4%.",
+              "zh-Hans": "将人工交接时间减少 80%，并将内部线索转化率从 13.6% 提升至 27.4%。",
+              "zh-Hant": "將人工交接時間減少 80%，並將內部線索轉化率從 13.6% 提升至 27.4%。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": ["e-northstar-metric"],
+            "metrics": [
+              {
+                "id": "handover-reduction",
+                "value": "80%",
+                "unit": "reduction",
+                "label": {
+                  "en-GB": "manual handover time reduction",
+                  "zh-Hans": "人工交接时间减少",
+                  "zh-Hant": "人工交接時間減少"
+                },
+                "evidence_ids": ["e-northstar-metric"]
+              },
+              {
+                "id": "conversion-improvement",
+                "value": "13.6% to 27.4%",
+                "unit": "conversion rate",
+                "label": {
+                  "en-GB": "internal lead conversion",
+                  "zh-Hans": "内部线索转化率",
+                  "zh-Hant": "內部線索轉化率"
+                },
+                "evidence_ids": ["e-northstar-metric"]
+              }
+            ]
+          }
+        ],
+        "selection_tags": ["ai", "delivery", "portfolio-governance", "pm"]
+      }
+    ],
+    "education": [
+      {
+        "id": "eastbridge-msc",
+        "institution": {
+          "en-GB": "Eastbridge University",
+          "zh-Hans": "东桥大学",
+          "zh-Hant": "東橋大學"
+        },
+        "degree": {
+          "en-GB": "MSc Digital Business",
+          "zh-Hans": "数字商业理学硕士",
+          "zh-Hant": "數位商務理學碩士"
+        },
+        "field": {
+          "en-GB": "Digital Business Strategy",
+          "zh-Hans": "数字商业战略",
+          "zh-Hant": "數位商務策略"
+        },
+        "dates": {
+          "start": "2022",
+          "end": "2023"
+        },
+        "highlights": []
+      }
+    ],
+    "skills": [
+      {
+        "id": "project-governance",
+        "name": {
+          "en-GB": "Project governance",
+          "zh-Hans": "项目治理",
+          "zh-Hant": "專案治理"
+        },
+        "category": "method",
+        "level": "Advanced",
+        "aliases": ["PMO", "portfolio governance"],
+        "evidence_ids": ["e-northstar-role"]
+      },
+      {
+        "id": "ai-product-delivery",
+        "name": {
+          "en-GB": "AI product delivery",
+          "zh-Hans": "AI 产品交付",
+          "zh-Hant": "AI 產品交付"
+        },
+        "category": "domain",
+        "level": "Advanced",
+        "aliases": ["AI delivery", "AI 项目交付"],
+        "evidence_ids": ["e-northstar-role"]
+      },
+      {
+        "id": "stakeholder-management",
+        "name": {
+          "en-GB": "Stakeholder management",
+          "zh-Hans": "干系人管理",
+          "zh-Hant": "利害關係人管理"
+        },
+        "category": "method",
+        "level": "Advanced",
+        "aliases": ["cross-functional communication"],
+        "evidence_ids": ["e-northstar-role"]
+      }
+    ],
+    "certifications": [
+      {
+        "id": "pmp",
+        "name": {
+          "en-GB": "PMP",
+          "zh-Hans": "PMP",
+          "zh-Hant": "PMP"
+        },
+        "issuer": {
+          "en-GB": "PMI",
+          "zh-Hans": "PMI",
+          "zh-Hant": "PMI"
+        },
+        "date": "2023",
+        "evidence_ids": ["e-pmp-certificate"]
+      }
+    ],
+    "projects": [
+      {
+        "id": "customer-copilot",
+        "name": {
+          "en-GB": "Customer Copilot rollout",
+          "zh-Hans": "Customer Copilot 上线项目",
+          "zh-Hant": "Customer Copilot 上線專案"
+        },
+        "role": {
+          "en-GB": "Delivery lead",
+          "zh-Hans": "交付负责人",
+          "zh-Hant": "交付負責人"
+        },
+        "summary": {
+          "en-GB": "Cross-functional implementation of a customer-facing AI workflow.",
+          "zh-Hans": "面向客户的 AI 工作流跨团队实施。",
+          "zh-Hant": "面向客戶的 AI 工作流跨團隊實施。"
+        },
+        "achievements": [
+          {
+            "id": "copilot-release",
+            "text": {
+              "en-GB": "Coordinated discovery, UAT, beta feedback and release readiness for a customer-facing AI workflow.",
+              "zh-Hans": "协调客户 AI 工作流的需求分析、UAT、Beta 反馈和发布准备。",
+              "zh-Hant": "協調客戶 AI 工作流的需求分析、UAT、Beta 回饋和發佈準備。"
+            },
+            "claim_status": "confirmed",
+            "evidence_ids": ["e-copilot-release"]
+          }
+        ],
+        "skills": ["ai-product-delivery", "stakeholder-management"],
+        "selection_tags": ["ai", "delivery", "customer-facing"]
+      }
+    ],
+    "languages": [
+      {
+        "id": "english",
+        "name": {
+          "en-GB": "English",
+          "zh-Hans": "英语",
+          "zh-Hant": "英語"
+        },
+        "fluency": {
+          "en-GB": "Fluent",
+          "zh-Hans": "流利",
+          "zh-Hant": "流利"
+        },
+        "framework": "CEFR"
+      },
+      {
+        "id": "mandarin",
+        "name": {
+          "en-GB": "Mandarin Chinese",
+          "zh-Hans": "中文",
+          "zh-Hant": "中文"
+        },
+        "fluency": {
+          "en-GB": "Native",
+          "zh-Hans": "母语",
+          "zh-Hant": "母語"
+        }
+      }
+    ]
+  },
+  "terminology": [
+    {
+      "id": "project-manager",
+      "terms": {
+        "en-GB": "Project Manager",
+        "zh-Hans": "项目经理"
+      }
+    },
+    {
+      "id": "user-acceptance-testing",
+      "terms": {
+        "en-GB": "User Acceptance Testing",
+        "zh-Hans": "用户验收测试"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-northstar-role",
+      "type": "employer",
+      "source": "sample-employment-record",
+      "locator": "northstar-ai/role-summary",
+      "excerpt": "Owned two AI workstreams and coordinated product delivery across business, product and engineering.",
+      "verified": true,
+      "captured_at": "2026-12-18"
+    },
+    {
+      "id": "e-northstar-metric",
+      "type": "employer",
+      "source": "sample-employment-record",
+      "locator": "northstar-ai/operating-metrics",
+      "excerpt": "Manual handover time reduced by 80%; internal lead conversion improved from 13.6% to 27.4%.",
+      "verified": true,
+      "captured_at": "2026-12-18"
+    },
+    {
+      "id": "e-pmp-certificate",
+      "type": "certificate",
+      "source": "sample-certificate",
+      "locator": "credential-id:PMP-SAMPLE-001",
+      "excerpt": "Project Management Professional certification.",
+      "verified": true,
+      "captured_at": "2026-12-18"
+    },
+    {
+      "id": "e-copilot-release",
+      "type": "portfolio",
+      "source": "sample-project-record",
+      "locator": "customer-copilot/release-notes",
+      "excerpt": "Discovery, UAT, beta feedback and release readiness completed for customer-facing AI workflow.",
+      "verified": true,
+      "captured_at": "2026-12-18"
+    }
+  ]
+}

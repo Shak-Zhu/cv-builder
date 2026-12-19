@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "attachment_defaults": {
+    "photo": "omit",
+    "birth_date": "omit",
+    "address": "city-only",
+    "nationality": "omit",
+    "salary": "omit",
+    "references": "omit"
+  },
+  "markets": {
+    "mainland-cn": {
+      "locale": "zh-Hans",
+      "paper": "a4",
+      "output_defaults": {"en": "en-GB", "zh": "zh-Hans"},
+      "page_targets": {"student": [1], "early": [1], "default": [1, 2]},
+      "direct_recruiter_field_policy": {"photo": "optional"}
+    },
+    "uk": {
+      "locale": "en-GB",
+      "paper": "a4",
+      "output_defaults": {"en": "en-GB", "zh": "zh-Hans"},
+      "page_targets": {"default": [1, 2]}
+    },
+    "us": {
+      "locale": "en-US",
+      "paper": "letter",
+      "output_defaults": {"en": "en-US", "zh": "zh-Hans"},
+      "page_targets": {"student": [1], "early": [1], "default": [1, 2]}
+    },
+    "eu-generic": {
+      "locale": null,
+      "paper": "a4",
+      "output_defaults": {"en": "en-GB", "zh": "zh-Hans"},
+      "page_targets": {"default": [1, 2]}
+    },
+    "international": {
+      "locale": null,
+      "paper": "a4",
+      "output_defaults": {"en": "en-GB", "zh": "zh-Hans"},
+      "page_targets": {"default": [1]}
+    }
+  },
+  "channels": {
+    "ats-portal": {"application_layout_preferred": true},
+    "chinese-platform": {
+      "application_layout_preferred": true,
+      "fields_to_check_in_form": ["photo", "birth_date", "salary"]
+    },
+    "public-sector": {
+      "application_layout_preferred": true,
+      "fields_to_check_in_form": ["photo", "birth_date", "nationality"]
+    },
+    "federal": {
+      "market": "us",
+      "page_limit": 2,
+      "application_layout_preferred": true
+    }
+  }
+}

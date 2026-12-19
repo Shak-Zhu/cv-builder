@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "input_mode": "from_scratch",
+  "material_state": "none",
+  "conversation_locale": "zh-Hans",
+  "market": "us",
+  "channel": "ats-portal",
+  "channel_locale": "en-US"
+}
